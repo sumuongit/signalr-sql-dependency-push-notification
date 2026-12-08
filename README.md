@@ -139,12 +139,9 @@ The notification count is updated, and users can open the notification panel to 
 The application demonstrates two main UI components:
 
 - **Notification Alert:** Displays the updated notification count.
+  ![Push Notification](https://github.com/sumuongit/signalr-sql-dependency-push-notification/blob/master/PushNotification/Images/PN1.PNG)
 - **Notification Details:** Displays information about newly added records.
-  **Notification Alert:**
-![Push Notification](https://github.com/sumuongit/signalr-sql-dependency-push-notification/blob/master/PushNotification/Images/PN1.PNG)
-
-**Notification Detail:**
-![Push Notification](https://github.com/sumuongit/signalr-sql-dependency-push-notification/blob/master/PushNotification/Images/PN2.PNG)
+  ![Push Notification](https://github.com/sumuongit/signalr-sql-dependency-push-notification/blob/master/PushNotification/Images/PN2.PNG)
 
 ## Important Notes
 
